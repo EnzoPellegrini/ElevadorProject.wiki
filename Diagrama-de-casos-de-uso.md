@@ -115,3 +115,36 @@
 
 ### Pós-condição
 * O usuário master atribui as permissões aos devidos usuários.
+
+# Agente: Controlador
+
+# Caso de uso: Acessar sistema
+
+### Pré-condição
+* O usuário controlador deve estar cadastrado no sistema com as devidas permissões
+
+### Fluxo Principal
+* O usuário controlador insere suas credencias e efetua o login no sistema.[FS104]
+
+### Fluxo Alternativo [FS104]
+* Caso as credenciais estejam incorretas, o login é negado pelo sistema.
+
+### Pós-condição
+* O usuário controlador é autenticado no sistema.
+
+# Caso de uso: Configura elevadores
+
+### Pré-condição
+* O usuário controlador deve estar logado no sistema.
+
+### Fluxo Principal
+* O usuário controlador insere no sistema a quantidade de elevadores do hotel.
+* O usuário controlador insere no sistema a quantidade de andares do hotel.
+* O usuário controlador insere no sistema quais desses andares são VIP. [FS105]
+* O usuário controlador poderá ativar/desativar os elevadores.
+
+### Fluxo Alternativo [FS105]
+* Caso existam andares VIP, o usuário controlador insere no sistema quais passageiros possuem permissão desses andares VIP.
+
+### Pós-condição
+* O usuário controlador configurou com sucesso os elevadores.
