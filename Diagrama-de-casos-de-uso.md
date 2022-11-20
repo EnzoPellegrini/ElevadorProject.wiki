@@ -97,12 +97,21 @@
 * O usuário mestre deve estar logado no sistema.
 
 ### Fluxo Principal
-* O usuário mestre poderá determinar as permissões de um usuário.
 * O usuário mestre poderá criar novos usuários.
 * O usuário mestre poderá deletar usuários.
-
-### Fluxo Alternativo [FS103]
-* Caso as credenciais estejam incorretas, o login é negado pelo sistema.
+* O usuário mestre poderá consultar as autorizações dos usuários.
 
 ### Pós-condição
-* O usuário master é autenticado no sistema.
+* O usuário master gerencia as bases dos usuários.
+
+# Caso de uso: Gerenciar autorizações
+
+### Pré-condição
+* O usuário mestre deve estar logado no sistema.
+
+### Fluxo Principal
+* O usuário mestre poderá atribuir a permissão de master a usuários.
+* O usuário mestre poderá atribuir a permissão de controlador a usuários.
+
+### Pós-condição
+* O usuário master atribui as permissões aos devidos usuários.
