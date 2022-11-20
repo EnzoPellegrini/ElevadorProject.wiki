@@ -7,7 +7,7 @@
 # Caso de uso: Seleciona andar
 
 ### Pré-condição
-* O Locador precisa estar cadastrado no sistema.
+* O elevador precisa estar ativo
 
 ### Fluxo Principal
 * Sistema solicita os dados referentes ao veículo que deseja ser cadastrado (tipo do veículo, marca, modelo, período de empréstimo, preço do empréstimo e, se necessário, informações específicas).
