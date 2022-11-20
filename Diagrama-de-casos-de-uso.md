@@ -2,9 +2,9 @@
 
 # Especificação de Casos de Uso:
 
-# Passageiro:
+# Agente: Passageiro
 
-# Seleciona andar
+# Caso de uso: Seleciona andar
 
 ### Pré-condição
 * O Locador precisa estar cadastrado no sistema.
