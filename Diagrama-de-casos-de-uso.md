@@ -1,1 +1,1 @@
-![image](https://user-images.githubusercontent.com/100705918/190027203-9439c0b8-70c5-4bb7-bef2-8d41b4a466b1.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagramaElevador.drawio.png)
