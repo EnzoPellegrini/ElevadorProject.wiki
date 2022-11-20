@@ -90,3 +90,19 @@
 
 ### Pós-condição
 * O usuário master é autenticado no sistema.
+
+# Caso de uso: Gerenciar usuários
+
+### Pré-condição
+* O usuário mestre deve estar logado no sistema.
+
+### Fluxo Principal
+* O usuário mestre poderá determinar as permissões de um usuário.
+* O usuário mestre poderá criar novos usuários.
+* O usuário mestre poderá deletar usuários.
+
+### Fluxo Alternativo [FS103]
+* Caso as credenciais estejam incorretas, o login é negado pelo sistema.
+
+### Pós-condição
+* O usuário master é autenticado no sistema.
