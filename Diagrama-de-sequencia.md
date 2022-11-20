@@ -1,1 +1,1 @@
-;;
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/sequencia-seleciona-andar.png)
