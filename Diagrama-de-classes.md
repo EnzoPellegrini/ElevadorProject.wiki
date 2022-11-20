@@ -1,1 +1,1 @@
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-de-classes.drawio.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-de-classes.png)
