@@ -14,28 +14,63 @@
 * É exibido no display interno o andar que o elevador se encontra e os que ele irá parar.
 * No lado externo dos elevadores, é indicado se o mesmo esta subindo ou descendo
 
-### Fluxo Alternativo [FS101]
-* Passageiro seleciona andar VIP.
-   * A câmera do elevador é utiliza para identificar se o passageiro tem as permissões para acessar o andar selecionado, caso não possua, o elevador não irá permitir o acesso ao andar
-
 ### Pós-condição
 * O elevador se direciona para o andar selecionado.
 
-# Agente: Passageiro
+# Agente: Periféricos
 
-# Caso de uso: Seleciona andar
+# Caso de uso: Verifica carga maxima
 
 ### Pré-condição
 * O elevador precisa estar ativo
 
 ### Fluxo Principal
-* O passageiro interage com o painel e seleciona o andar.
-* É exibido no display interno o andar que o elevador se encontra e os que ele irá parar.
-* No lado externo dos elevadores, é indicado se o mesmo esta subindo ou descendo
-
-### Fluxo Alternativo [FS101]
-* Passageiro seleciona andar VIP.
-   * A câmera do elevador é utiliza para identificar se o passageiro tem as permissões para acessar o andar selecionado, caso não possua, o elevador não irá permitir o acesso ao andar
+* O display interno do elevador informa a ultrapassagem da carga máxima permitida.
+* O elevador não fecha as portas, evitando que os passageiros sejam levados para o andar de destino, até a retirada do excesso de carga.
 
 ### Pós-condição
-* O elevador se direciona para o andar selecionado.
+* Assim que for feita a retirada do excesso de carga, as portas são fechadas e o elevador se direciona ao andar de destino.
+
+# Caso de uso: Verifica incêndio
+
+### Pré-condição
+* O elevador precisa estar ativo
+
+### Fluxo Principal
+* O display interno do elevador exibe o alerta de incêndio.
+* O elevador se dirige ao térreo.
+
+### Fluxo Alternativo [FS101]
+* Caso o elevador já esteja localizado no térreo e sem passageiros, as portas continuam abertas e o alerta em exibição.
+
+### Pós-condição
+* O elevador não se movimenta enquanto o alerta estiver ativo.
+
+# Caso de uso: Verifica emergencia
+
+### Pré-condição
+* O elevador precisa estar ativo
+
+### Fluxo Principal
+* O display interno do elevador exibe o alerta de emergencia.
+* O elevador se dirige ao andar mais próximo.
+* As portas do elevador se abrem
+* Assim que todos os passageiros saírem do elevador, as portas se fecham.
+
+### Pós-condição
+* O elevador não se movimenta enquanto o alerta estiver ativo.
+
+# Caso de uso: Verifica camera interna
+
+### Pré-condição
+* O elevador precisa estar ativo
+* O passageiro deve selecionar um andar VIP
+
+### Fluxo Principal
+* A câmera do elevador é ativada para efetuar o reconhecimento facial do passageiro
+
+### Fluxo Alternativo [FS102]
+* Caso o passageiro não seja reconhecido como VIP, o elevador não é autoriza a levar o passageiro ao andar VIP.
+
+### Pós-condição
+* O elevador se direciona ao andar VIP selecionado pelo passageiro.
