@@ -1,1 +1,1 @@
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagramaElevador.drawio.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-casos-de-uso.png)
