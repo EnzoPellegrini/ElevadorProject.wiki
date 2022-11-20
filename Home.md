@@ -1,2 +1,2 @@
-<h1>Integrantes:<h1>
-Enzo Pellegrini 22.120.077-7
+## Integrantes
+- Aluno: Enzo Pellegrini, RA: 22.120.077-7
