@@ -116,6 +116,18 @@
 ### Pós-condição
 * O usuário master atribui as permissões aos devidos usuários.
 
+# Caso de uso: Grava log
+
+### Pré-condição
+* O usuário master deve estar logado no sistema.
+* O usuário master deve ter tomado uma ação no sistema.
+
+### Fluxo Principal
+* O usuário master utilizou alguma ação no sistema.
+
+### Pós-condição
+* Logs com data e horário são registrados com as ações tomadas pelo usuário master e seu login.
+
 # Agente: Controlador
 
 # Caso de uso: Acessar sistema
@@ -148,3 +160,16 @@
 
 ### Pós-condição
 * O usuário controlador configurou com sucesso os elevadores.
+
+# Caso de uso: Grava log
+
+### Pré-condição
+* O usuário controlador deve estar logado no sistema.
+* O usuário controlador deve ter tomado uma ação no sistema.
+
+### Fluxo Principal
+* O usuário controlador utilizou alguma ação no sistema.
+
+
+### Pós-condição
+* Logs com data e horário são registrados com as ações tomadas pelo usuário controlador e seu login.
