@@ -2,10 +2,9 @@
 
 # Especificação de Casos de Uso:
 
-# ◆ Cadastrar Veículo:
+# Passageiro:
 
-### Atores
-* Locador
+# Seleciona andar
 
 ### Pré-condição
 * O Locador precisa estar cadastrado no sistema.
