@@ -10,19 +10,13 @@
 * O elevador precisa estar ativo
 
 ### Fluxo Principal
-* Sistema solicita os dados referentes ao veículo que deseja ser cadastrado (tipo do veículo, marca, modelo, período de empréstimo, preço do empréstimo e, se necessário, informações específicas).
-* Locador informa os dados referentes ao veículo:
-   * Tipo do veículo;
-   * Marca;
-   * Modelo;
-   * Período de Empréstimo;
-   * Preço do Empréstimo;
-   * Informações Específicas (Carros/Motos/Vans: Ano, Placa);
-* Sistema informa para o locador os dados para que ele envie o carro para a realização da vistoria (Endereço, data e hora de funcionamento) e deixa o pedido de cadastro como pendente. [FS101]
+* O passageiro interage com o painel e seleciona o andar.
+* É exibido no display interno o andar que o elevador se encontra e os que ele irá parar.
+* No lado externo dos elevadores, é indicado se o mesmo esta subindo ou descendo
 
 ### Fluxo Alternativo [FS101]
-* Locador decide não enviar carro para vistoria.
+* Passageiro seleciona andar VIP.
    * Após um período de 5 dias, o pedido de cadastro de veículo é expirado e então o veículo não é liberado para poder ser alugado.
 
 ### Pós-condição
-* Pedido de cadastro de veículo fica em espera até ou a vistoria ser realizada ou até o período máximo estabelecido de dias ser atingido.
+* O elevador se direciona para o andar selecionado.
