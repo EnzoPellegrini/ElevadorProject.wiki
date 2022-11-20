@@ -38,7 +38,7 @@
 
 ### Fluxo Principal
 * O display interno do elevador exibe o alerta de incêndio.
-* O elevador se dirige ao térreo.
+* O elevador se dirige ao térreo. [FS101]
 
 ### Fluxo Alternativo [FS101]
 * Caso o elevador já esteja localizado no térreo e sem passageiros, as portas continuam abertas e o alerta em exibição.
@@ -60,17 +60,33 @@
 ### Pós-condição
 * O elevador não se movimenta enquanto o alerta estiver ativo.
 
-# Caso de uso: Verifica camera interna
+# Caso de uso: Verifica camera interna.
 
 ### Pré-condição
-* O elevador precisa estar ativo
-* O passageiro deve selecionar um andar VIP
+* O elevador precisa estar ativo.
+* O passageiro deve selecionar um andar VIP.
 
 ### Fluxo Principal
-* A câmera do elevador é ativada para efetuar o reconhecimento facial do passageiro
+* A câmera do elevador é ativada para efetuar o reconhecimento facial do passageiro. [FS102]
 
 ### Fluxo Alternativo [FS102]
 * Caso o passageiro não seja reconhecido como VIP, o elevador não é autoriza a levar o passageiro ao andar VIP.
 
 ### Pós-condição
 * O elevador se direciona ao andar VIP selecionado pelo passageiro.
+
+# Agente: Master
+
+# Caso de uso: Acessar sistema
+
+### Pré-condição
+* O usuário master deve estar cadastrado no sistema com as devidas permissões
+
+### Fluxo Principal
+* O usuário master insere suas credencias e efetua o login no sistema.[FS103]
+
+### Fluxo Alternativo [FS103]
+* Caso as credenciais estejam incorretas, o login é negado pelo sistema.
+
+### Pós-condição
+* O usuário master é autenticado no sistema.
