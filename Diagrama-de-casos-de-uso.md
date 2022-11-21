@@ -91,18 +91,27 @@
 ### Pós-condição
 * O usuário master é autenticado no sistema.
 
-# Caso de uso: Gerenciar usuários
+# Caso de uso: Cadastrar usuários
 
 ### Pré-condição
 * O usuário mestre deve estar logado no sistema.
 
 ### Fluxo Principal
 * O usuário mestre poderá criar novos usuários.
-* O usuário mestre poderá deletar usuários.
-* O usuário mestre poderá consultar as autorizações dos usuários.
 
 ### Pós-condição
-* O usuário master gerencia as bases dos usuários.
+* O usuário master cadastrou um novo usuário.
+
+# Caso de uso: Deletar usuários
+
+### Pré-condição
+* O usuário mestre deve estar logado no sistema.
+
+### Fluxo Principal
+* O usuário mestre poderá deletar usuários.
+
+### Pós-condição
+* O usuário master deletou um usuário.
 
 # Caso de uso: Gerenciar autorizações
 
