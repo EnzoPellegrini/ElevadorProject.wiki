@@ -17,10 +17,10 @@
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/gerencia-autorizacoes-sequencia-master.png)
 
 ## Cadastra usuários
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/cadastrar-usuarios-sequencia-master.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/cadastra-usuario-sequencia-master.png)
 
 ## Deleta usuários
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/deletar-usuarios-sequencia-master.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/deletar-usuario-sequencia-master.png)
 
 ## Acessar sistema
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/acessar-sistema-sequencia-master.png)
