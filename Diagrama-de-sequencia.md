@@ -27,3 +27,6 @@
 
 ## Configura hotel
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/configura-hotel-sequencia-controlador.png)
+
+## Gravar log
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/sequencia-gravar-log.png)
