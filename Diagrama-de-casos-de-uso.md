@@ -1,4 +1,4 @@
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-casos-de-uso3.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-casos-de-uso4.png)
 
 # Especificação de Casos de Uso:
 
