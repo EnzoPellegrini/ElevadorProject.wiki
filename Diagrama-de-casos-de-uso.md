@@ -153,7 +153,7 @@
 ### Pós-condição
 * O usuário controlador é autenticado no sistema.
 
-# Caso de uso: Configura elevadores
+# Caso de uso: Configura Hotel
 
 ### Pré-condição
 * O usuário controlador deve estar logado no sistema.
@@ -162,7 +162,6 @@
 * O usuário controlador insere no sistema a quantidade de elevadores do hotel.
 * O usuário controlador insere no sistema a quantidade de andares do hotel.
 * O usuário controlador insere no sistema quais desses andares são VIP. [FS105]
-* O usuário controlador poderá ativar/desativar os elevadores.
 
 ### Fluxo Alternativo [FS105]
 * Caso existam andares VIP, o usuário controlador insere no sistema quais passageiros possuem permissão desses andares VIP.
