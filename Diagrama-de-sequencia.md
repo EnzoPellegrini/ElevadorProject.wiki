@@ -11,4 +11,4 @@
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/verifica-emergencia-sequencia-periferico.png)
 
 ## Verifica camera interna
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/verifica-camera-interna-sequencia-periferico.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/verifica-camera-interna-sequencia-master.png)
