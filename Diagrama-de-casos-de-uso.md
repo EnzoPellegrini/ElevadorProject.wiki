@@ -41,9 +41,9 @@
 
 ### Fluxo Principal
 * O display interno do elevador exibe o alerta de incêndio.
-* O elevador se dirige ao térreo. [FS101]
+* O elevador se dirige ao térreo. [FS103]
 
-### Fluxo Alternativo [FS101]
+### Fluxo Alternativo [FS103]
 * Caso o elevador já esteja localizado no térreo e sem passageiros, as portas continuam abertas e o alerta em exibição.
 
 ### Pós-condição
@@ -82,9 +82,9 @@
 * O usuário master deve estar cadastrado no sistema com as devidas permissões
 
 ### Fluxo Principal
-* O usuário master insere suas credencias e efetua o login no sistema.[FS103]
+* O usuário master insere suas credencias e efetua o login no sistema.[FS104]
 
-### Fluxo Alternativo [FS103]
+### Fluxo Alternativo [FS104]
 * Caso as credenciais estejam incorretas, o login é negado pelo sistema.
 
 ### Pós-condição
@@ -144,9 +144,9 @@
 * O usuário controlador deve estar cadastrado no sistema com as devidas permissões
 
 ### Fluxo Principal
-* O usuário controlador insere suas credencias e efetua o login no sistema.[FS104]
+* O usuário controlador insere suas credencias e efetua o login no sistema.[FS105]
 
-### Fluxo Alternativo [FS104]
+### Fluxo Alternativo [FS105]
 * Caso as credenciais estejam incorretas, o login é negado pelo sistema.
 
 ### Pós-condição
@@ -160,9 +160,9 @@
 ### Fluxo Principal
 * O usuário controlador insere no sistema a quantidade de elevadores do hotel.
 * O usuário controlador insere no sistema a quantidade de andares do hotel.
-* O usuário controlador insere no sistema quais desses andares são VIP. [FS105]
+* O usuário controlador insere no sistema quais desses andares são VIP. [FS106]
 
-### Fluxo Alternativo [FS105]
+### Fluxo Alternativo [FS106]
 * Caso existam andares VIP, o usuário controlador insere no sistema quais passageiros possuem permissão desses andares VIP.
 
 ### Pós-condição
