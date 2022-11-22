@@ -14,6 +14,9 @@
 * É exibido no display interno o andar que o elevador se encontra e os que ele irá parar.
 * No lado externo dos elevadores, é indicado se o mesmo esta subindo ou descendo
 
+### Fluxo Alternativo [FS101]
+* Caso o andar seleciona for VIP, a câmera do elevador é ativada para efetuar o reconhecimento facial do passageiro
+
 ### Pós-condição
 * O elevador se direciona para o andar selecionado.
 
@@ -60,20 +63,16 @@
 ### Pós-condição
 * O elevador não se movimenta enquanto o alerta estiver ativo.
 
-# Caso de uso: Verifica camera interna.
+# Caso de uso: Verifica câmera interna.
 
 ### Pré-condição
-* O elevador precisa estar ativo.
-* O passageiro deve selecionar um andar VIP.
+* Verifica status da câmera do elevador.
 
 ### Fluxo Principal
-* A câmera do elevador é ativada para efetuar o reconhecimento facial do passageiro. [FS102]
-
-### Fluxo Alternativo [FS102]
-* Caso o passageiro não seja reconhecido como VIP, o elevador não é autoriza a levar o passageiro ao andar VIP.
+* Verifica status da câmera do elevador.
 
 ### Pós-condição
-* O elevador se direciona ao andar VIP selecionado pelo passageiro.
+* Retorna status da câmera do elevador.
 
 # Agente: Master
 
