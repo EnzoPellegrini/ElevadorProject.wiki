@@ -23,7 +23,7 @@
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/deletar-usuario-sequencia-master.png)
 
 ## Acessar sistema
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/sequencia-acessar-sistema.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/acessar-sistema-sequencia.png)
 
 ## Configura hotel
 ![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/configura-hotel-sequencia-controlador.png)
