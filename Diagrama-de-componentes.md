@@ -1,1 +1,1 @@
-![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-de-componentes.png)
+![image](https://github.com/EnzoPellegrini/ElevadorProject/blob/main/diagrama-de-components.png)
